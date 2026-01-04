@@ -1,0 +1,14 @@
+name = "Tableaux"
+version = "0.1.0"
+defaultTargets = ["Tableaux"]
+
+[[lean_lib]]
+name = "Tableaux"
+
+[[lean_exe]]
+name = "tableaux"
+root = "Main"
+
+[[require]]
+scope = "leanprover-community"
+name = "mathlib"
